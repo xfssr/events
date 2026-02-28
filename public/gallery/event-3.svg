@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="Event 3 placeholder">
+  <rect width="960" height="640" fill="#f6f1e8"/>
+  <rect x="100" y="110" width="760" height="420" rx="20" fill="#eadfcf"/>
+  <path d="M150 420L300 220L450 420Z" fill="#cbb79d"/>
+  <path d="M350 430L510 190L670 430Z" fill="#b59f82"/>
+  <path d="M550 430L690 260L820 430Z" fill="#dacbb5"/>
+</svg>

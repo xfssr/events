@@ -1,0 +1,38 @@
+﻿:root {
+  --bg: #fbf8f2;
+  --surface: #fffdf9;
+  --surface-muted: #f6f0e7;
+  --text: #211d18;
+  --text-soft: #5d5144;
+  --border: #ddd1bf;
+  --border-strong: #bcae98;
+  --accent: #e3c695;
+  --accent-strong: #8c6f42;
+  --font-body: 'Rubik', 'Noto Sans Hebrew', 'Segoe UI', Tahoma, sans-serif;
+  --font-display: 'Assistant', 'Rubik', 'Noto Sans Hebrew', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

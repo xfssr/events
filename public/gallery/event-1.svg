@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="Event 1 placeholder">
+  <rect width="960" height="640" fill="#f5efe5"/>
+  <rect x="80" y="120" width="800" height="400" rx="20" fill="#e8ddcc"/>
+  <circle cx="220" cy="220" r="44" fill="#c7b69a"/>
+  <circle cx="370" cy="260" r="56" fill="#bba78b"/>
+  <circle cx="560" cy="230" r="48" fill="#cebda3"/>
+  <circle cx="730" cy="280" r="60" fill="#b29d80"/>
+</svg>
